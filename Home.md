@@ -1,1 +1,1 @@
-Página principal Wiki
+En la sección de [Code] (https://github.com/dalvarezp-co/Proyecto-1-BI)
