@@ -5,4 +5,4 @@ En la sección de [<> Code](https://github.com/dalvarezp-co/Proyecto-1-BI) se en
 - Notebook con los 3 algoritmos implementados y matrices de confusión generadas - proyecto_grupo13.ipynb, confusion_matrix_Bayes.png, confusion_matrix_logist.png, confusion_matrix_RandomForest.png
 - Excel con aporte individual - Aporte-Individual.xlsx
 
-El [enlace al video](https://youtu.be/wlBRwe4-0HA) mostrando el proyecto y sus resultados
+El [enlace al video](https://youtu.be/4yvpJExXD9o) mostrando el proyecto y sus resultados
