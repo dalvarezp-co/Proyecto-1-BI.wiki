@@ -1,4 +1,4 @@
-# Grupo 13
+## Grupo 13
 
 En la sección de [<> Code](https://github.com/dalvarezp-co/Proyecto-1-BI) se encuentran los siguientes entregables:
 
