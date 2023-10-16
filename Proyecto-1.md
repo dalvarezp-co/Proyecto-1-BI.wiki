@@ -1,7 +1,7 @@
 ## Grupo 13
-Tomás Acosta
-Diego Rubio
-David Polo
+- Tomás Acosta
+- Diego Rubio
+- David Polo
 
 En la sección de [<> Code](https://github.com/dalvarezp-co/Proyecto-1-BI) se encuentran los siguientes entregables:
 
